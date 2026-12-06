@@ -1,0 +1,1 @@
+enum class LogLevel { INFO, SUCCESS, ERROR, WARNING };

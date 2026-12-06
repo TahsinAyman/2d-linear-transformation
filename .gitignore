@@ -1,0 +1,33 @@
+# Build folders
+/build/
+/dist/
+
+# CMake files
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/Makefile
+
+# Compiled object files and libraries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# IDE/editor
+.vscode/
+/.idea/
+*.suo
+*.user
+*.userosscache
+*.swp
+
+# Packages
+*.tar.gz
+*.zip
+
+# macOS
+.DS_Store
