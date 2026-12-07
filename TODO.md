@@ -1,0 +1,3 @@
+- [ ] Understand how to show decimal point vectors in a graph
+- [ ] implement mathutils.h with testing and test cases
+- [ ] implement sin, cos and sec functions
