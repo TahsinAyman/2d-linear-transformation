@@ -9,6 +9,8 @@ public:
   virtual void print(std::ostream &os) const = 0;
   virtual void vector(double x, double y) = 0;
   virtual void clear() = 0;
+  virtual void test() = 0;
+  virtual void grid() = 0;
   friend std::ostream &operator<<(std::ostream &os, const Space &p) {
     p.print(os);
     return os;
